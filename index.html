@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<!-- saved from url=(0039)file:///Users/ad/Downloads/index_6.html -->
 <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4901428323700954" crossorigin="anonymous"></script>
 <title>Western Cape Caravan Parks — The Complete Guide</title>
+<meta name="description" content="Browse 37 caravan parks and campsites across 13 Western Cape regions, with descriptions, contact details and maps. Search by town or activity, or filter by region and pets.">
+<link rel="canonical" href="https://southafricacamp.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com/">
-<link href="./index_files/css2" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
 <style>
   :root {
     --sand: #fffbf5;
@@ -491,6 +493,18 @@
   }
   footer strong { color: #fff176; }
   footer p { margin-bottom: 8px; }
+  footer a { color: rgba(255,255,255,0.85); }
+
+  /* ── SITE NAV AND INTERNAL LINKS ── */
+  .site-nav { background: #0d3b7a; padding: 12px 24px; display: flex; align-items: center; gap: 12px 24px; flex-wrap: wrap; }
+  .site-nav a { color: rgba(255,255,255,0.82); font-size: 0.9rem; text-decoration: none; }
+  .site-nav a:hover { color: #fff; text-decoration: underline; }
+  .site-nav .logo { color: #fff; font-size: 1.1rem; font-weight: 700; }
+  .site-nav .logo span { color: #ffca28; }
+  .card-name a, .region-title a { color: inherit; text-decoration: none; }
+  .card-name a:hover, .region-title a:hover { text-decoration: underline; }
+  .card-details-link { display: block; width: fit-content; margin-bottom: 14px; font-size: 0.82rem; font-weight: 600; color: #0277bd; text-decoration: none; }
+  .card-details-link:hover { text-decoration: underline; }
 
   /* ── HIDDEN ── */
   .park-entry { }
@@ -689,6 +703,16 @@
 </head>
 <body>
 
+<!-- SITE NAV -->
+<nav class="site-nav" aria-label="Site">
+  <a href="/" class="logo">South Africa<span>Camp</span></a>
+  <a href="/">Directory</a>
+  <a href="/regions/">Regions</a>
+  <a href="/guides/">Guides</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+</nav>
+
 <!-- HERO -->
 <section class="hero">
   <div class="hero-bg"></div>
@@ -770,7 +794,7 @@
       <option value="cederberg">Cederberg</option>
     </select>
   </div>
-  <p class="result-count" id="resultCount"><span id="countNum">35</span> parks found</p>
+  <p class="result-count" id="resultCount"><span id="countNum">37</span> parks found</p>
 </div>
 
 <!-- MAIN CONTENT -->
@@ -782,7 +806,7 @@
   <section class="region-section region-block" id="sec-cape-peninsula" data-region="cape-peninsula">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Cape Peninsula</h2>
+      <h2 class="region-title"><a href="/regions/cape-peninsula.html">Cape Peninsula</a></h2>
       <span class="region-count">3 parks</span>
     </div>
     <div class="cards-grid">
@@ -793,13 +817,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets Allowed</span>
           <span class="card-region-tag">Cape Peninsula</span>
-          <h3 class="card-name">Imhoff Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/imhoff-caravan-park.html">Imhoff Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             66 Wireless Road, Kommetjie, Cape Peninsula
           </p>
           <p class="card-desc">A beloved 3-star resort on the Atlantic seaboard in the historic village of Kommetjie, just 150m from Long Beach. Grassed, electrified stands surrounded by trees and fynbos, with clear views of Chapman's Peak. Features chalets, games room, kids playground and secure access control.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/imhoff-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Beach 150m</span>
             <span class="card-tag">Surfing</span>
@@ -838,13 +863,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets Allowed</span>
           <span class="card-region-tag">Cape Peninsula</span>
-          <h3 class="card-name">Ou Skip Holiday Resort</h3>
+          <h3 class="card-name"><a href="/parks/ou-skip-holiday-resort.html">Ou Skip Holiday Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             1 Ou Skip Road, Melkbosstrand — 30km from Cape Town
           </p>
           <p class="card-desc">A 3-star SA Grading Council resort and one of the largest caravan parks in the Western Cape. Situated directly adjacent to the Atlantic Ocean — cross a road and you're on the beach. Views of Table Mountain. Ideal family getaway with strong community atmosphere.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/ou-skip-holiday-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Beach Access</span>
             <span class="card-tag">3-Star</span>
@@ -883,13 +909,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Cape Peninsula</span>
-          <h3 class="card-name">Chapman's Peak Cottages &amp; Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/chapmans-peak-cottages-caravan-park.html">Chapman's Peak Cottages &amp; Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Main Road, Noordhoek — 40km from Cape Town
           </p>
           <p class="card-desc">A relaxed, family enterprise on a 12-acre property at the foot of Chapman's Peak. Tree-lined campsites with a rustic farm feel — ducks, geese, dogs and cats roam freely. 46 grassed caravan/camping sites, 2 cottages, kids playground, splash pool and laundry. Adjacent to the Peninsula Sandstone Fynbos.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/chapmans-peak-cottages-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Farm Atmosphere</span>
             <span class="card-tag">Fynbos</span>
@@ -927,7 +954,7 @@
   <section class="region-section region-block" id="sec-west-coast" data-region="west-coast">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">West Coast</h2>
+      <h2 class="region-title"><a href="/regions/west-coast.html">West Coast</a></h2>
       <span class="region-count">5 parks</span>
     </div>
     <div class="cards-grid">
@@ -938,13 +965,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">West Coast</span>
-          <h3 class="card-name">Leentjiesklip Holiday Resort</h3>
+          <h3 class="card-name"><a href="/parks/leentjiesklip-holiday-resort.html">Leentjiesklip Holiday Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Jon Olafsson Road, Langebaan — 120km from Cape Town
           </p>
           <p class="card-desc">One of the West Coast's most popular resorts, overlooking the world-famous Langebaan Lagoon with arguably the most beautiful sunsets in South Africa. 147 grassed stands (24 with private ablutions), excellent security. Superb for windsurfing, kitesurfing, swimming and spring wildflowers.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/leentjiesklip-holiday-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Lagoon Views</span>
             <span class="card-tag">Kitesurfing</span>
@@ -983,13 +1011,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">West Coast</span>
-          <h3 class="card-name">Vensterklip Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/vensterklip-caravan-park.html">Vensterklip Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             R366, near Elands Bay — 220km from Cape Town
           </p>
           <p class="card-desc">On the edge of a UNESCO World Heritage Site next to the Verlorenvlei wetland, 5km from the famous 6-star Elands Bay left-hand surf break. Rich in San rock art and cave dwellings. One of the wildest and most beautiful coastal settings in the Western Cape — sunsets and crayfish are legendary.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/vensterklip-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">World Heritage</span>
             <span class="card-tag">Surfing</span>
@@ -1024,13 +1053,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">West Coast</span>
-          <h3 class="card-name">Stywelyne Beach Resort</h3>
+          <h3 class="card-name"><a href="/parks/stywelyne-beach-resort.html">Stywelyne Beach Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             1 Garnaal Street, Laaiplek, Velddrif
           </p>
           <p class="card-desc">Municipal resort at the mouth of the Berg River on the West Coast, near the world-famous bokkoms (dried fish) of Velddrif. 74 electrified caravan and camping stands, self-catering chalets, two swimming pools and a children's playground. Excellent for angling, crayfish diving and birdwatching along the estuary.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/stywelyne-beach-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Berg River</span>
             <span class="card-tag">Fishing</span>
@@ -1065,13 +1095,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets (National Park)</span>
           <span class="card-region-tag">West Coast</span>
-          <h3 class="card-name">West Coast National Park</h3>
+          <h3 class="card-name"><a href="/parks/west-coast-national-park.html">West Coast National Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Langebaan, West Coast — 120km from Cape Town
           </p>
           <p class="card-desc">SANParks camping along the world-renowned Langebaan Lagoon. Famous for spectacular spring wildflower displays (Aug–Oct), diverse birdlife and a pristine Atlantic coastline. Campsites are well equipped with electricity, ablutions and braai facilities inside the national park boundary.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/west-coast-national-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">SANParks</span>
             <span class="card-tag">Wildflowers</span>
@@ -1106,13 +1137,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Overberg / Helderberg</span>
-          <h3 class="card-name">Kogel Bay Resort</h3>
+          <h3 class="card-name"><a href="/parks/kogel-bay-resort.html">Kogel Bay Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Clarence Drive, between Gordon's Bay &amp; Rooi Els
           </p>
           <p class="card-desc">One of the most dramatically situated campsites in South Africa, set inside the Kogel Berg Biosphere Reserve. A 4km sandy beach sheltered by high fynbos-covered mountains — the south-easter doesn't reach here. Managed by the City of Cape Town. Non-electrified sites. Whale watching in season.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/kogel-bay-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Biosphere Reserve</span>
             <span class="card-tag">Whale Watching</span>
@@ -1154,7 +1186,7 @@
   <section class="region-section region-block" id="sec-winelands" data-region="winelands">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Cape Winelands</h2>
+      <h2 class="region-title"><a href="/regions/winelands.html">Cape Winelands</a></h2>
       <span class="region-count">2 parks</span>
     </div>
     <div class="cards-grid">
@@ -1165,13 +1197,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Cape Winelands</span>
-          <h3 class="card-name">Mountain Breeze Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/mountain-breeze-caravan-park.html">Mountain Breeze Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Near Stellenbosch, Cape Winelands
           </p>
           <p class="card-desc">Centrally positioned in the Cape Winelands with quick access to Stellenbosch, Cape Town and Franschhoek. An ideal base for wine routes, mountain and hiking trails, nearby beaches and local markets. A relaxed park surrounded by vineyards and mountain scenery.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/mountain-breeze-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Wine Routes</span>
             <span class="card-tag">Hiking</span>
@@ -1202,13 +1235,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Cape Winelands</span>
-          <h3 class="card-name">Slanghoek Mountain Resort</h3>
+          <h3 class="card-name"><a href="/parks/slanghoek-mountain-resort.html">Slanghoek Mountain Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             R45, Rawsonville, Breede River Wine Valley
           </p>
           <p class="card-desc">Front-row seats to the Winelands' most dramatic mountain scenery in the Slanghoek Valley. A well-kept resort with optional private hot tubs at select sites — a special treat after wine tasting along the R45. Perfect harvest-season base for vineyards, scenic drives and walking trails.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/slanghoek-mountain-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Mountain Views</span>
             <span class="card-tag">Hot Tubs</span>
@@ -1246,7 +1280,7 @@
   <section class="region-section region-block" id="sec-breede" data-region="breede">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Breede River Valley</h2>
+      <h2 class="region-title"><a href="/regions/breede.html">Breede River Valley</a></h2>
       <span class="region-count">2 parks</span>
     </div>
     <div class="cards-grid">
@@ -1257,13 +1291,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Breede River Valley</span>
-          <h3 class="card-name">Silwerstrand Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/silwerstrand-caravan-park.html">Silwerstrand Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             R60 Road, Robertson — 5km from town, 130km from Cape Town
           </p>
           <p class="card-desc">Privately owned family resort on the banks of the Breede River with sweeping Langeberg Mountain views. Campers return year after year for the superb watersports — canoeing, boating, water skiing and fishing. Electrified grassed sites, swimming pool with super-tube, kids playground. Sister park to Montagu Caravan Park.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/silwerstrand-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Breede River</span>
             <span class="card-tag">Water Skiing</span>
@@ -1302,13 +1337,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Breede River Valley</span>
-          <h3 class="card-name">Montagu Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/montagu-caravan-park.html">Montagu Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             4 Middel Street, Montagu — 160km from Cape Town on Route 62
           </p>
           <p class="card-desc">Set in an apricot orchard with panoramic views of the Cogmans Kloof Mountains. Midway between Cape Town and Oudtshoorn on the famous Route 62 — one of South Africa's great scenic drives. Features heated indoor pools, hot mineral springs nearby, padstalle, arts &amp; crafts and top wine cellars. 80 shaded grassed sites, chalets, wooden huts and backpackers.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/montagu-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Route 62</span>
             <span class="card-tag">Hot Springs</span>
@@ -1346,7 +1382,7 @@
   <section class="region-section region-block" id="sec-overberg" data-region="overberg">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Overberg</h2>
+      <h2 class="region-title"><a href="/regions/overberg.html">Overberg</a></h2>
       <span class="region-count">2 parks</span>
     </div>
     <div class="cards-grid">
@@ -1356,13 +1392,14 @@
         <div class="card-map-strip"></div>
         <div class="card-body">
           <span class="card-region-tag">Overberg</span>
-          <h3 class="card-name">Vloedbos Campsite</h3>
+          <h3 class="card-name"><a href="/parks/vloedbos.html">Vloedbos Campsite</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Between Caledon &amp; Bredasdorp — 45km from Hermanus
           </p>
           <p class="card-desc">Nestled in the lush countryside of the Overberg, Vloedbos offers a serene farm-style camping experience surrounded by fynbos. Situated in an area rich with Overberg natural beauty, close to whale-watching territory and the Hermanus coastline.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/vloedbos.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Fynbos</span>
             <span class="card-tag">Overberg</span>
@@ -1392,13 +1429,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Overberg</span>
-          <h3 class="card-name">Die Dam Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/die-dam-caravan-park.html">Die Dam Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Near Quoin Point Nature Reserve, Overberg
           </p>
           <p class="card-desc">A remote coastal campsite that provides access to the Quoin Point Nature Reserve and some of the most unspoilt beaches in the Overberg. Excellent for fishing, beach walking and star-gazing in a quiet, off-the-beaten-track setting near the southern tip of Africa.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/die-dam-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Nature Reserve</span>
             <span class="card-tag">Remote</span>
@@ -1431,7 +1469,7 @@
   <section class="region-section region-block" id="sec-karoo" data-region="karoo">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Karoo</h2>
+      <h2 class="region-title"><a href="/regions/karoo.html">Karoo</a></h2>
       <span class="region-count">2 parks</span>
     </div>
     <div class="cards-grid">
@@ -1442,13 +1480,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets (National Park)</span>
           <span class="card-region-tag">Karoo</span>
-          <h3 class="card-name">Karoo National Park</h3>
+          <h3 class="card-name"><a href="/parks/karoo-national-park.html">Karoo National Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             12km from Beaufort West, off the N1 Highway
           </p>
           <p class="card-desc">An award-winning campsite (24 sites) inside this expansive 750km² national park, facing the Nuweveld Mountains. Home to lion, black rhino, Cape mountain zebra, gemsbok and over 200 bird species. Award-winning facilities — hot ablutions, electricity, restaurant, shop, 4×4 trail and guided night drives. The definitive N1 stopover.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/karoo-national-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">SANParks</span>
             <span class="card-tag">Big Game</span>
@@ -1487,13 +1526,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Karoo</span>
-          <h3 class="card-name">Oppi Dam</h3>
+          <h3 class="card-name"><a href="/parks/oppi-dam.html">Oppi Dam</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Schoemanshoek Valley, 14km from Oudtshoorn
           </p>
           <p class="card-desc">Dramatic setting at the foot of the majestic Swartberg Mountains in the picturesque Schoemanshoek Valley, en route to the world-famous Cango Caves. An intimate campsite for those wanting to explore Oudtshoorn's ostriches, caves and Karoo landscapes from a peaceful base.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/oppi-dam.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Swartberg Mountains</span>
             <span class="card-tag">Cango Caves Nearby</span>
@@ -1526,7 +1566,7 @@
   <section class="region-section region-block" id="sec-garden-route" data-region="garden-route">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Garden Route</h2>
+      <h2 class="region-title"><a href="/regions/garden-route.html">Garden Route</a></h2>
       <span class="region-count">8 parks</span>
     </div>
     <div class="cards-grid">
@@ -1537,13 +1577,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Victoria Bay Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/victoria-bay-caravan-park.html">Victoria Bay Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Victoria Bay, 10km from George
           </p>
           <p class="card-desc">Widely regarded as one of South Africa's best-positioned caravan parks — with stands perched directly above the ocean offering 180° bay views. Vic Bay is a legendary right-hand point break for surfers. 30 electrified stands across two terraces (Western has private ablutions), dolphins and whale sightings regular.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/victoria-bay-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Ocean Views</span>
             <span class="card-tag">Surfing</span>
@@ -1578,13 +1619,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Glentana Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/glentana-caravan-park.html">Glentana Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Glentana, between George &amp; Mossel Bay — 100m from beach
           </p>
           <p class="card-desc">Barely 100 metres from the beach between George and Mossel Bay. Glentana is a small, unpretentious coastal village offering crystal-clear swimming, excellent surfing, fishing and snorkelling. A favourite for summer family holidays with easy beach access and a relaxed Garden Route atmosphere.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/glentana-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">100m to Beach</span>
             <span class="card-tag">Swimming</span>
@@ -1619,13 +1661,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets (National Park)</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Ebb &amp; Flow / Wilderness National Park</h3>
+          <h3 class="card-name"><a href="/parks/ebb-flow-wilderness-national-park.html">Ebb &amp; Flow / Wilderness National Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Touw River, Wilderness, Garden Route
           </p>
           <p class="card-desc">SANParks' Ebb &amp; Flow campsite on the banks of the Touw River, in the heart of South Africa's famous Garden Route — where lakes, rivers, estuaries and beaches meet lush forests. Superb canoeing, 280+ bird species and well-maintained facilities. A short drive to the famous "Map of Africa" viewpoint and Wilderness beach.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/ebb-flow-wilderness-national-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">SANParks</span>
             <span class="card-tag">Canoeing</span>
@@ -1664,13 +1707,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Buffalo Bay Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/buffalo-bay-caravan-park.html">Buffalo Bay Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Walker Road, Buffels Bay, Goukamma Marine Reserve — N2 between George &amp; Knysna
           </p>
           <p class="card-desc">Impossibly positioned on a grassy peninsula inside the Goukamma Marine Reserve, almost completely surrounded by waves. Wake up to dolphins surfing in front of your caravan. 85 sites on grass and paving, many sea-facing. Exceptional fishing, surfing and sunrise views. One of the most photographed campsites in South Africa.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/buffalo-bay-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Marine Reserve</span>
             <span class="card-tag">Dolphins</span>
@@ -1705,13 +1749,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Lake Brenton Holiday Resort</h3>
+          <h3 class="card-name"><a href="/parks/lake-brenton-holiday-resort.html">Lake Brenton Holiday Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Knysna Lagoon, Brenton-on-Lake, Garden Route
           </p>
           <p class="card-desc">Situated on the Knysna Lagoon in the heart of the Garden Route. 100 shady, fully electrified sites with excellent laundry facilities, boating and fishing. Free laundromat. Perfect base for Knysna Heads, oyster festival, elephant park and the world-famous Garden Route.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/lake-brenton-holiday-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Knysna Lagoon</span>
             <span class="card-tag">100 Sites</span>
@@ -1746,13 +1791,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Monks Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/monks-caravan-park.html">Monks Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Main Road, Knysna — walking distance to town
           </p>
           <p class="card-desc">A small, intimate park of 22 electrified sites on the Knysna Lagoon, within easy walking distance of Knysna town, the waterfront and restaurants. Clean ablutions and a laid-back atmosphere. Ideal for those wanting to be in the heart of Knysna without the crowds of larger resorts.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/monks-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Knysna Lagoon</span>
             <span class="card-tag">Walk to Town</span>
@@ -1786,13 +1832,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets Allowed</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Keurbooms Lagoon Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/keurbooms-lagoon-caravan-park.html">Keurbooms Lagoon Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             N2, Plettenberg Bay — beside Keurbooms River
           </p>
           <p class="card-desc">One of South Africa's great caravan parks — 270 grassed sites on the Keurbooms River (32 directly on the water's edge). Set in world-renowned Plettenberg Bay, the park is a 2-minute walk from the lagoon beach. Legendary family destination for surfing, diving, boating, water skiing and sundowners on the water. Advance booking essential in season.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/keurbooms-lagoon-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">270 Sites</span>
             <span class="card-tag">Waterfront Sites</span>
@@ -1831,13 +1878,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Garden Route</span>
-          <h3 class="card-name">Jongensfontein Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/jongensfontein-caravan-park.html">Jongensfontein Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Jongensfontein, Hessequa Municipality — Garden Route
           </p>
           <p class="card-desc">The flagship campsite of the Hessequa Municipality, consistently praised for its excellent facilities, management and coastal setting. Located in the small, unspoilt village of Jongensfontein between Still Bay and Mossel Bay, offering excellent fishing, swimming and peaceful dune landscapes.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/jongensfontein-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Flagship Resort</span>
             <span class="card-tag">Coastal</span>
@@ -1875,7 +1923,7 @@
   <section class="region-section region-block" id="sec-cederberg" data-region="cederberg">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Cederberg &amp; West Coast Mountains</h2>
+      <h2 class="region-title"><a href="/regions/cederberg.html">Cederberg &amp; West Coast Mountains</a></h2>
       <span class="region-count">2 parks</span>
     </div>
     <div class="cards-grid">
@@ -1885,13 +1933,14 @@
         <div class="card-map-strip karoo"></div>
         <div class="card-body">
           <span class="card-region-tag">Cederberg</span>
-          <h3 class="card-name">Kleinfontein Campsite</h3>
+          <h3 class="card-name"><a href="/parks/kleinfontein.html">Kleinfontein Campsite</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Northern Cederberg Mountains, at the foot of Kleinfontein
           </p>
           <p class="card-desc">A scenic mountain campsite tucked into the northern Cederberg, renowned for its star-gazing (some of the darkest skies in South Africa), ancient rock art, dramatic rock formations and excellent hiking. The Cederberg is a UNESCO Biosphere Reserve rich in fynbos, Bushman paintings and endangered Clanwilliam cedar trees.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/kleinfontein.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Star Gazing</span>
             <span class="card-tag">Rock Art</span>
@@ -1922,13 +1971,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Cederberg</span>
-          <h3 class="card-name">Kardoesie</h3>
+          <h3 class="card-name"><a href="/parks/kardoesie.html">Kardoesie</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             N7 at the top of Piekenierskloof Pass, near Citrusdal
           </p>
           <p class="card-desc">Perched at the top of the scenic Piekenierskloof Pass on the N7 — a natural gateway between Cape Town and the Cederberg. Kardoesie has been welcoming travellers and caravanners for decades, offering a tranquil mountain setting surrounded by citrus farms and fynbos, with spectacular pass views.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/kardoesie.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Mountain Pass</span>
             <span class="card-tag">Citrus Country</span>
@@ -1961,7 +2011,7 @@
   <section class="region-section region-block" id="sec-hartenbos" data-region="hartenbos">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Hartenbos &amp; Mossel Bay</h2>
+      <h2 class="region-title"><a href="/regions/hartenbos.html">Hartenbos &amp; Mossel Bay</a></h2>
       <span class="region-count">3 parks</span>
     </div>
     <div class="cards-grid">
@@ -1972,13 +2022,14 @@
         <div class="card-body">
           <span class="pet-badge pet-no">🐾 No Pets Allowed</span>
           <span class="card-region-tag">Hartenbos / Mossel Bay</span>
-          <h3 class="card-name">ATKV Hartenbos</h3>
+          <h3 class="card-name"><a href="/parks/atkv-hartenbos.html">ATKV Hartenbos</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             h/v Kaap de Goedehoop &amp; Majubalaan, Hartenbos, 6520 — 11km from Mossel Bay
           </p>
           <p class="card-desc">South Africa's most iconic ATKV resort — 579 caravan and camping sites across multiple blocks, right on the beach. Heated pools, waterpark, mini-golf, amphitheatre, restaurants, games arcade and the famous Hartenbos Museum. A December holiday institution for South African families for nearly 90 years. Self-catering units, rondavels and luxury hotel rooms also available.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/atkv-hartenbos.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">579 Sites</span>
             <span class="card-tag">Beach</span>
@@ -2017,13 +2068,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Hartenbos / Mossel Bay</span>
-          <h3 class="card-name">Dibiki Holiday Resort</h3>
+          <h3 class="card-name"><a href="/parks/dibiki-holiday-resort.html">Dibiki Holiday Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Near Hartenbos River, off R102, Hartenbos, 6520 — 9km from Mossel Bay
           </p>
           <p class="card-desc">Peaceful family resort tucked at the end of a quiet road on the Hartenbos River and lagoon, 1km from Hartenbos Beach. Grassed and paved camping sites, wooden self-catering chalets, swimming pool, lapa, trampoline and children's play area. AA Wall of Fame recipient. Ideal for those wanting proximity to the beach without the crowds of the larger ATKV resort.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/dibiki-holiday-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">River &amp; Lagoon</span>
             <span class="card-tag">1km to Beach</span>
@@ -2062,13 +2114,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Hartenbos / Mossel Bay</span>
-          <h3 class="card-name">Hartenbos Lagoon Resort</h3>
+          <h3 class="card-name"><a href="/parks/hartenbos-lagoon-resort.html">Hartenbos Lagoon Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Port Natal Road, Hartenbos, 6520
           </p>
           <p class="card-desc">Dream Resorts property on the banks of the Hartenbos Lagoon, offering grassed camping sites alongside self-catering chalets. Swimming pool with patio, children's play area including trampoline and jungle gym. Excellent bird watching over the lagoon. Secure parking. 8km from Mossel Bay, 25km from George Airport.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/hartenbos-lagoon-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Lagoon Setting</span>
             <span class="card-tag">Birdwatching</span>
@@ -2110,7 +2163,7 @@
   <section class="region-section region-block" id="sec-sedgefield" data-region="sedgefield">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Sedgefield</h2>
+      <h2 class="region-title"><a href="/regions/sedgefield.html">Sedgefield</a></h2>
       <span class="region-count">1 park</span>
     </div>
     <div class="cards-grid">
@@ -2121,13 +2174,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Sedgefield</span>
-          <h3 class="card-name">Swartvlei Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/swartvlei-caravan-park.html">Swartvlei Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Off N2, 5km from Sedgefield — 20km from Knysna, 40km from George
           </p>
           <p class="card-desc">Seaside campsite nestled alongside Swartvlei Lake, renowned for its lush canopy trees and tranquil setting. 154 grassed sites (49 electrified), fully fenced with security cameras. Activities include swimming at Swartvlei Beach, paragliding from the Cloud 9 launch site, hiking to Gericke's Point and Sedgefield's famous Slow Food Market. Africa's first designated "Slow Town" — the Garden Route at its most unhurried.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/swartvlei-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Swartvlei Lake</span>
             <span class="card-tag">154 Sites</span>
@@ -2165,7 +2219,7 @@
   <section class="region-section region-block" id="sec-stillbay" data-region="stillbay">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Still Bay / Stilbaai</h2>
+      <h2 class="region-title"><a href="/regions/stillbay.html">Still Bay / Stilbaai</a></h2>
       <span class="region-count">1 park</span>
     </div>
     <div class="cards-grid">
@@ -2176,13 +2230,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Still Bay / Stilbaai</span>
-          <h3 class="card-name">Ellensrust Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/ellensrust-caravan-park.html">Ellensrust Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             1 Main Road East, Still Bay East, Stilbaai, 6674
           </p>
           <p class="card-desc">One of the Southern Cape's great caravan parks — 338 grassed sites and 21 chalets occupying a magnificent position between the Blue Flag Stilbaai beach and the calm Goukou River lagoon. Two aquatic worlds steps apart: surf in the morning, paddle on the lagoon in the afternoon. Spotless ablutions kept immaculate even in peak season. Superb fishing in both sea and river. Book well ahead for December.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/ellensrust-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Blue Flag Beach</span>
             <span class="card-tag">338 Sites</span>
@@ -2220,7 +2275,7 @@
   <section class="region-section region-block" id="sec-paternoster" data-region="paternoster">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Paternoster &amp; Cape Columbine</h2>
+      <h2 class="region-title"><a href="/regions/paternoster.html">Paternoster &amp; Cape Columbine</a></h2>
       <span class="region-count">1 park</span>
     </div>
     <div class="cards-grid">
@@ -2231,13 +2286,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Paternoster / Cape Columbine</span>
-          <h3 class="card-name">Tietiesbaai Rest Camp</h3>
+          <h3 class="card-name"><a href="/parks/tietiesbaai-rest-camp.html">Tietiesbaai Rest Camp</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Cape Columbine Nature Reserve, 6km from Paternoster — 155km from Cape Town
           </p>
           <p class="card-desc">60 raw seafront campsites on the wild Atlantic inside the Cape Columbine Nature Reserve — the furthest westerly point in the Western Cape. No electricity (solar only for ablutions). The last manually operated lighthouse in South Africa stands on Castle Rock above. Legendary for crayfish diving, perlemoen, rock fishing and Namaqualand spring flowers. In-season bookings via Saldanha Bay Municipality; off-season first come, first served. Pure, untouched West Coast.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/tietiesbaai-rest-camp.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Nature Reserve</span>
             <span class="card-tag">Seafront Sites</span>
@@ -2275,7 +2331,7 @@
   <section class="region-section region-block" id="sec-overberg-ext" data-region="overberg-ext">
     <div class="region-header">
       <div class="region-dot"></div>
-      <h2 class="region-title">Overberg — Hermanus, Gansbaai &amp; Kleinmond</h2>
+      <h2 class="region-title"><a href="/regions/overberg-ext.html">Overberg — Hermanus, Gansbaai &amp; Kleinmond</a></h2>
       <span class="region-count">5 parks</span>
     </div>
     <div class="cards-grid">
@@ -2286,13 +2342,14 @@
         <div class="card-body">
           <span class="pet-badge pet-yes">🐾 Pets Welcome</span>
           <span class="card-region-tag">Overberg — Gansbaai</span>
-          <h3 class="card-name">Uilenkraalsmond Resort</h3>
+          <h3 class="card-name"><a href="/parks/uilenkraalsmond-resort.html">Uilenkraalsmond Resort</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Via Franskraal, 7km from Gansbaai — 175km from Cape Town
           </p>
           <p class="card-desc">One of the oldest and most loved family resorts in the Overberg, where the Uilenkraals River estuary and lagoon meet the Atlantic. 110 camping/caravan sites plus 40 chalets (including sea-view units). Coffee shop, super slide, convenience store, mini-golf and holiday programme for kids. Base for world-famous shark cage diving, whale watching and the Dyer Island penguin colony at Gansbaai.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/uilenkraalsmond-resort.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Lagoon &amp; Beach</span>
             <span class="card-tag">Shark Diving</span>
@@ -2327,13 +2384,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Overberg — Gansbaai</span>
-          <h3 class="card-name">Gansbaai Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/gansbaai-caravan-park.html">Gansbaai Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Franken Street, Gansbaai
           </p>
           <p class="card-desc">Municipal caravan park in the heart of Gansbaai, the world capital of great white shark cage diving. 116 sites with electricity, ablution facilities, hikes, walks and fishing. Perfectly positioned to access whale watching (June–December), the Dyer Island penguin and seal colony, and the famous "Shark Alley" boat trips — all departing from nearby Kleinbaai harbour.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/gansbaai-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">116 Sites</span>
             <span class="card-tag">Shark Diving</span>
@@ -2368,13 +2426,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Overberg — Hermanus</span>
-          <h3 class="card-name">Onrus Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/onrus-caravan-park.html">Onrus Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             De Villiers Street, Onrusrivier — just outside Hermanus
           </p>
           <p class="card-desc">Beloved municipal caravan park in the charming village of Onrus, metres from the Onrus River mouth and beach. A firm favourite with repeat visitors who come year after year for the relaxed atmosphere and proximity to Hermanus — the world's best land-based whale watching destination. Quiet Overberg village character with easy access to Hermanus restaurants and the Walker Bay whale route.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/onrus-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">River Mouth</span>
             <span class="card-tag">Whale Watching</span>
@@ -2409,13 +2468,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Overberg — Kleinmond</span>
-          <h3 class="card-name">Kleinmond Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/kleinmond-caravan-park.html">Kleinmond Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             39 Geelhout Avenue (Middelrivier Weg), Kleinmond, 7195 — 90km from Cape Town
           </p>
           <p class="card-desc">Municipal campsite inside the UNESCO Kogelberg Biosphere Reserve between Betty's Bay and Hermanus. A small mountain river runs through the park all the way to the lagoon and beach. Shaded grassed sites with stunning mountain views and a footpath to the 3.5km sandy beach. Heaven for birdwatchers — the Kogelberg is one of the most biodiverse fynbos areas on earth.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/kleinmond-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">UNESCO Biosphere</span>
             <span class="card-tag">Mountain River</span>
@@ -2450,13 +2510,14 @@
         <div class="card-body">
           <span class="pet-badge pet-unknown">🐾 Confirm With Park</span>
           <span class="card-region-tag">Overberg — Kleinmond</span>
-          <h3 class="card-name">Palmiet Caravan Park</h3>
+          <h3 class="card-name"><a href="/parks/palmiet-caravan-park.html">Palmiet Caravan Park</a></h3>
           <p class="card-location">
             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             Palmiet Road, Kleinmond area
           </p>
           <p class="card-desc">Overstrand municipal park tucked into the pristine Palmiet River Valley — one of the most ecologically intact fynbos river systems in the Western Cape and part of the UNESCO Kogelberg Biosphere Reserve. River swimming, hiking and exceptional birdwatching in a serene, lightly-visited setting. A hidden gem for nature lovers wanting something quieter than the main coast parks.</p>
           <button class="read-more-btn" onclick="toggleDesc(this)">Read more ▾</button>
+          <a class="card-details-link" href="/parks/palmiet-caravan-park.html">Full details →</a>
           <div class="card-tags">
             <span class="card-tag">Palmiet River</span>
             <span class="card-tag">UNESCO Biosphere</span>
@@ -2634,6 +2695,7 @@
   <p><strong>Western Cape Caravan Parks Directory</strong></p>
   <p>The most complete guide to caravan parks &amp; camping sites in the Western Cape, South Africa.</p>
   <p style="margin-top:16px; font-size:0.78rem;">Data compiled from official sources, park websites and operator contact details. Always confirm availability directly with the park before travelling.</p>
+  <p style="margin-top:16px;"><a href="/">Home</a> &middot; <a href="/regions/">Regions</a> &middot; <a href="/guides/">Guides</a> &middot; <a href="/about.html">About</a> &middot; <a href="/contact.html">Contact</a></p>
 </footer>
 
 <script>
