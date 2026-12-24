@@ -7,14 +7,15 @@
 <title>Hartenbos Lagoon Resort — Hartenbos, Western Cape | SouthAfricaCamp</title>
 <meta name="description" content="Full guide to Hartenbos Lagoon Resort in Hartenbos, Western Cape. Dream Resorts property on the banks of the Hartenbos Lagoon, offering grassed camping sites alongside self-catering chal...">
 <link rel="canonical" href="https://southafricacamp.com/parks/hartenbos-lagoon-resort.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Campground", "name": "Hartenbos Lagoon Resort", "description": "Dream Resorts property on the banks of the Hartenbos Lagoon, offering grassed camping sites alongside self-catering chalets. Swimming pool with patio, children's play area including trampoline and jun", "address": {"@type": "PostalAddress", "addressLocality": "Hartenbos", "addressRegion": "Western Cape", "addressCountry": "ZA"}, "geo": {"@type": "GeoCoordinates", "latitude": "\u221234.1250", "longitude": "22.1190"}, "url": "https://southafricacamp.com/parks/hartenbos-lagoon-resort.html", "telephone": "+27446954416"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Dream Resorts?", "acceptedAnswer": {"@type": "Answer", "text": "Dream Resorts is a South African hospitality group that manages several caravan and holiday resorts across the Garden Route and Eastern Cape. Their properties tend to offer more consistent service standards than purely municipal operations. Booking is done through their online portal or via phone."}}, {"@type": "Question", "name": "Is the Hartenbos Lagoon clean enough for swimming?", "acceptedAnswer": {"@type": "Answer", "text": "The lagoon is generally clean and suitable for swimming and wading, though water quality can vary seasonally. Check with resort management on arrival, particularly after heavy rainfall events upstream. The lagoon is tidal and not as consistently swimmable as the open beach 2km away."}}, {"@type": "Question", "name": "Are chalets available at Hartenbos Lagoon Resort?", "acceptedAnswer": {"@type": "Answer", "text": "Dream Resorts properties typically offer self-catering chalets alongside camping and caravan sites. Check their website for current accommodation mix and pricing — the chalet inventory changes over time and some configurations include bungalows and fully-equipped units."}}]}</script>
 <style>
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/dm-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'DM Sans Fallback';src:local('Arial'),local('Roboto'),local('Liberation Sans');size-adjust:104%;ascent-override:95.4%;descent-override:29.8%;line-gap-override:0%}
 :root{--sand:#fffbf5;--earth:#ff7043;--deep:#1565c0;--forest:#0288d1;--sage:#26a69a;--sky:#b3e5fc;--ocean:#0277bd;--text:#1a237e;--muted:#5c6bc0;--card-bg:#fff;--border:#e3f2fd}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:#f0f7ff;color:var(--text);line-height:1.7}
+body{font-family:'DM Sans','DM Sans Fallback',sans-serif;background:#f0f7ff;color:var(--text);line-height:1.7}
 a{color:var(--ocean);text-decoration:none}a:hover{text-decoration:underline}
 .site-nav{background:#0d3b7a;padding:12px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .site-nav .logo{color:#fff;font-size:1.1rem;font-weight:700;text-decoration:none}
@@ -66,6 +67,36 @@ p{margin-bottom:1rem;color:#334}
 .faq-item{margin-bottom:20px}
 .faq-item h3{font-size:1rem;font-weight:700;color:var(--text);margin-bottom:6px}
 .faq-item p{margin-bottom:0;color:#334;font-size:.95rem}
+
+/* Hero and footer text: the global p colour made these dark on navy */
+.page-hero p,.site-footer p{color:inherit}
+.page-hero .meta{opacity:.85}
+
+/* Phones */
+@media(max-width:600px){
+.site-nav{padding:4px 16px;gap:0;justify-content:space-between}
+.site-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.92rem}
+.site-nav .logo{flex:0 0 100%}
+.page-hero,.page-hero[style]{padding:24px 20px!important}
+.page-hero .badge{margin-bottom:10px;font-size:.82rem}
+.page-hero .subtitle{margin-bottom:10px}
+.page-hero p:last-child{margin-bottom:0}
+.content-wrap,.park-detail{padding:16px 16px 40px}
+.breadcrumb{margin-bottom:8px}
+.breadcrumb a{display:inline-block;padding:11px 0}
+.info-box{padding:12px}
+.info-box .label,.park-card-region,.tag{font-size:.82rem}
+.info-box .value{overflow-wrap:anywhere}
+.park-card-town,.park-card-desc{font-size:.9rem}
+.park-card-link{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:.92rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.cta-row{position:sticky;bottom:0;z-index:5;flex-wrap:nowrap;gap:8px;margin:20px -16px;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:#f0f7ff;border-top:1px solid var(--border)}
+.cta-row .btn{flex:1 1 auto;padding:8px 10px;white-space:nowrap}
+.map-embed{height:260px}
+.site-footer{margin-top:24px}
+.site-footer a{display:inline-block;padding:11px 4px}
+}
+@media(hover:none){.park-card:hover{transform:none}}
 </style>
 </head>
 <body>

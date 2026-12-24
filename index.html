@@ -6,10 +6,14 @@
 <title>Western Cape Caravan Parks — The Complete Guide</title>
 <meta name="description" content="Browse 37 caravan parks and campsites across 13 Western Cape regions, with descriptions, contact details and maps. Search by town or activity, or filter by region and pets.">
 <link rel="canonical" href="https://southafricacamp.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-700-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/dm-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'DM Sans Fallback';src:local('Arial'),local('Roboto'),local('Liberation Sans');size-adjust:104%;ascent-override:95.4%;descent-override:29.8%;line-gap-override:0%}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/playfair-display-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/playfair-display-700-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
   :root {
     --sand: #fffbf5;
     --earth: #ff7043;
@@ -29,7 +33,7 @@
   html { scroll-behavior: smooth; }
 
   body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans', 'DM Sans Fallback', sans-serif;
     background: #f0f7ff;
     color: var(--text);
     line-height: 1.6;
@@ -152,7 +156,7 @@
     background: none;
     border: none;
     color: rgba(255,255,255,0.55);
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans', 'DM Sans Fallback', sans-serif;
     font-size: 0.82rem;
     font-weight: 500;
     letter-spacing: 0.05em;
@@ -206,7 +210,7 @@
     border: 1.5px solid var(--border);
     border-radius: 10px;
     background: white;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans', 'DM Sans Fallback', sans-serif;
     font-size: 0.95rem;
     color: var(--text);
     outline: none;
@@ -219,7 +223,7 @@
     border: 1.5px solid var(--border);
     border-radius: 10px;
     background: white;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans', 'DM Sans Fallback', sans-serif;
     font-size: 0.9rem;
     color: var(--text);
     outline: none;
@@ -351,7 +355,7 @@
     background: none;
     border: none;
     color: #0288d1;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans', 'DM Sans Fallback', sans-serif;
     font-size: 0.8rem;
     font-weight: 600;
     cursor: pointer;
@@ -666,7 +670,7 @@
     border: none;
     border-radius: 50px;
     padding: 16px 32px;
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'DM Sans', 'DM Sans Fallback', sans-serif;
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
@@ -699,6 +703,68 @@
     box-shadow: 0 0 0 3px #a5d6a7, 0 8px 28px rgba(46,125,50,0.5);
   }
 
+  /* ── PHONES ── */
+  @media (max-width: 640px) {
+    .site-nav { padding: 4px 16px; gap: 0; justify-content: space-between; }
+    .site-nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.92rem; }
+    .site-nav .logo { flex: 0 0 100%; }
+
+    .hero-inner { padding: 24px 16px; }
+    .hero-tag { font-size: 0.82rem; letter-spacing: 0.02em; text-transform: none; padding: 4px 12px; margin-bottom: 14px; }
+    .hero h1 { font-size: 2.3rem; margin-bottom: 12px; }
+    .hero-sub { font-size: 1rem; font-weight: 400; line-height: 1.5; margin-bottom: 20px; }
+    .hero-stats { flex-wrap: nowrap; justify-content: space-between; gap: 8px; }
+    .hero-stat { padding-left: 10px; }
+    .hero-stat-num { font-size: 1.5rem; }
+    .hero-stat-label { font-size: 0.82rem; letter-spacing: 0; text-transform: none; }
+    .hero-actions { margin-top: 20px; }
+    .hero-pet-btn { width: 100%; justify-content: center; padding: 10px 20px; }
+    .hero-pet-btn .btn-sub { font-size: 0.82rem; letter-spacing: 0; text-transform: none; }
+
+    .nav-inner { padding: 0 8px; gap: 0; }
+    .nav-btn { min-height: 48px; padding: 12px; font-size: 0.9rem; letter-spacing: 0; color: rgba(255,255,255,0.8); }
+
+    .search-section { padding: 16px 16px 8px; }
+    .search-wrap { gap: 8px; }
+    .search-box { flex: 1 1 100%; min-width: 0; }
+    /* 16px stops iPhones zooming in when the field is tapped */
+    .search-box input, .filter-select { font-size: 1rem; min-height: 48px; }
+    .filter-select { width: 100%; }
+
+    .region-section { padding: 0 16px 32px; }
+    .region-header { gap: 10px; margin-bottom: 16px; padding-bottom: 8px; }
+    .region-title a { display: inline-block; padding: 4px 0; }
+    .cards-grid { gap: 16px; }
+    .card-body { padding: 16px; }
+    .pet-badge, .card-region-tag, .card-tag, .region-count { font-size: 0.82rem; }
+    .card-region-tag { letter-spacing: 0.04em; }
+    .card-name a { display: inline-block; padding: 10px 0; margin: -4px 0; }
+    .card-location { font-size: 0.9rem; }
+    .card-desc { font-size: 0.95rem; }
+    .read-more-btn { font-size: 0.9rem; min-height: 44px; padding: 0 12px 0 0; }
+    .card-details-link { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; font-size: 0.95rem; border: 1px solid #81d4fa; border-radius: 10px; }
+    .card-divider { margin-bottom: 6px; }
+    .card-contacts { gap: 0; }
+    .contact-row { min-height: 44px; font-size: 0.92rem; }
+    .contact-row a, .contact-row span a { display: inline-flex; align-items: center; min-height: 44px; word-break: normal; overflow-wrap: anywhere; }
+    .card-footer { padding: 8px 16px 12px; }
+    .card-gps { flex: 0 0 100%; font-size: 0.82rem; background: none; padding: 2px 0; }
+    .card-map-link, .card-stores-link { flex: 1; justify-content: center; min-height: 44px; margin: 0; padding: 8px; font-size: 0.88rem; border-radius: 10px; }
+
+    .stores-section { padding: 32px 0; scroll-margin-top: 48px; }
+    .stores-inner { padding: 0 16px; }
+    .stores-sub { margin-bottom: 20px; }
+    .chain-card { padding: 16px; }
+    .chain-type { font-size: 0.82rem; letter-spacing: 0.02em; color: rgba(255,255,255,0.75); }
+    .chain-locations { font-size: 0.92rem; }
+    .chain-btn { flex: 1; justify-content: center; min-height: 44px; font-size: 0.88rem; }
+
+    footer { padding: 28px 16px; }
+    footer p[style*="font-size"] { font-size: 0.82rem !important; }
+    footer a { display: inline-block; padding: 11px 4px; }
+  }
+  /* A tap leaves the hover state stuck on touch screens */
+  @media (hover: none) { .card:hover { transform: none; box-shadow: none; } }
 </style>
 </head>
 <body>
@@ -775,9 +841,9 @@
   <div class="search-wrap">
     <div class="search-box">
       <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
-      <input type="text" id="searchInput" placeholder="Search parks, towns, activities…" oninput="searchParks()">
+      <input type="search" id="searchInput" aria-label="Search parks" enterkeyhint="search" autocomplete="off" onkeydown="if(event.key==='Enter')this.blur()" placeholder="Search parks, towns, activities…" oninput="searchParks()">
     </div>
-    <select class="filter-select" id="regionFilter" onchange="filterByDropdown()">
+    <select class="filter-select" id="regionFilter" aria-label="Filter by region" onchange="filterByDropdown()">
       <option value="all">All Regions</option>
       <option value="cape-peninsula">Cape Peninsula</option>
       <option value="west-coast">West Coast</option>
@@ -2708,6 +2774,16 @@
     if (btn) btn.classList.add('active');
     document.getElementById('regionFilter').value = region;
     applyFilters();
+    showResults();
+  }
+
+  // Filtering shortens the page, so bring the reader back to the first result
+  function showResults() {
+    const section = document.querySelector('.search-section');
+    const navHeight = document.getElementById('mainNav').offsetHeight;
+    if (section.getBoundingClientRect().top < navHeight) {
+      window.scrollTo({ top: section.offsetTop - navHeight, behavior: 'instant' });
+    }
   }
 
   function filterByDropdown() {
@@ -2751,6 +2827,7 @@
     if (heroBtn) heroBtn.classList.toggle('active-filter', petFilterActive);
     // If turning off, reset hero button style
     applyFilters();
+    showResults();
   }
 
   // ── CAMPING STORES SECTION TOGGLE ──
